@@ -48,7 +48,7 @@ Propriétés liées à la barre se trouvant au deuxième niveau de l’objet  : 
 | --- | :---: |  :---: | :---: | --- | --- |
 | **color** | string | #3B88FD:80 | PBBarColor | -	Couleur de la barre (string) | Couleur de la barre de progression. Il est possible de définir un taux d’opacité (%).<br>Voir valeur par défaut. |
 | **offset** | real | 1.5 | PBBarOffset | - Taille du padding (real) | Padding entre la bordure extérieure et la barre de progression. |
-| **pictureFormObjName** | string | empty string | PBPictFormObjName | - Nom de l'objet de formulaire (string) | Nom de l’objet de formulaire de type image accueillant la barre de progression. |
+| **pictureFormObjName** | string | Chaîne vide | PBPictFormObjName | - Nom de l'objet de formulaire (string) | Nom de l’objet de formulaire de type image accueillant la barre de progression. |
 | **speed** | real | 1 | PBBarSpeed | - Vitesse d'animation (real) | La vitesse représente des tics.<br>Cela correspond au temps de transition entre chaque pourcent lors de l’animation. |
 
 <br>
