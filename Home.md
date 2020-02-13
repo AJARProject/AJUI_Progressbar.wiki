@@ -1,5 +1,5 @@
 ## Welcome to the AJUI_Progressbar wiki!
 
-This wiki includes documentation for the AJUI_Banner component in English and French.
+This wiki includes documentation for the AJUI_Progressbar component in English and French.
 
-Ce wiki inclut la documentation du composant AJUI_Banner en langue anglaise et en français.
+Ce wiki inclut la documentation du composant AJUI_Progressbar en langue anglaise et en français.
