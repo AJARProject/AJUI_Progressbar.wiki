@@ -1,9 +1,10 @@
 **[Home](https://github.com/AJARProject/AJUI_Progressbar/wiki)**
 
 **User Manual** :us:
-* Theory
+* Introduction
 
-  * [Introduction](https://github.com/AJARProject/AJUI_Progressbar/wiki/1.-Introduction)
+  * [Introduction](https://github.com/AJARProject/AJUI_Progressbar/wiki/0.-Introduction)
+  * [Getting Started](https://github.com/AJARProject/AJUI_Progressbar/wiki/1.-Getting-started)
 
 * Practice
 
@@ -11,13 +12,13 @@
   * [Properties and formulas](https://github.com/AJARProject/AJUI_Progressbar/wiki/3.-Properties-and-formulas)
   * [Formulas to manage the progress bar](https://github.com/AJARProject/AJUI_Progressbar/wiki/4.-Formulas-to-manage-the-progress-bar)
   * [Worker and storage 4D](https://github.com/AJARProject/AJUI_Progressbar/wiki/5.-Worker-and-storage-4D)
-  * [Getting Started](https://github.com/AJARProject/AJUI_Progressbar/wiki/6.-Getting-started)
 
 **Manuel d'utilisation** :fr:
 
-* Théorie
+* Introduction
 
-  * [Introduction](https://github.com/AJARProject/AJUI_Progressbar/wiki/FR---1.-Introduction)
+  * [Introduction](https://github.com/AJARProject/AJUI_Progressbar/wiki/FR---0.-Introduction)
+  * [Prise en main](https://github.com/AJARProject/AJUI_Progressbar/wiki/FR---1.-Prise-en-main)
 
 * Pratique
 
