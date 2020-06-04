@@ -26,4 +26,3 @@
   * [Propriétés et formules](https://github.com/AJARProject/AJUI_Progressbar/wiki/FR---3.-Propriétés-et-formules)
   * [Formules de gestion de la barre de progression](https://github.com/AJARProject/AJUI_Progressbar/wiki/FR---4.-Formules-de-gestion-de-la-barre-de-progression)
   * [Worker et storage 4D](https://github.com/AJARProject/AJUI_Progressbar/wiki/FR---5.-Worker-et-storage-4D)
-  * [Prise en main](https://github.com/AJARProject/AJUI_Progressbar/wiki/FR---6.-Prise-en-main)
