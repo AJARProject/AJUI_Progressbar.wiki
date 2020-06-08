@@ -1,6 +1,6 @@
 # Qu’est-ce que AJUI ProgressBar ?
 
-**AJUI ProgressBar** est un composant développé dans le langage 4D. Son utilisation est destiné aux développeurs 4D. L’intérêt de celui-ci est de pouvoir générer très facilement des barres de progression. Il s’appuie sur le langage SVG et sur la technologie des Worker de 4D afin de les modéliser en format image et de leur donner vie.
+**AJUI ProgressBar** est un composant développé dans le langage 4D. Il est destiné aux développeurs 4D. Il permet de pouvoir générer très facilement des barres de progression. Il s’appuie sur le langage SVG pour le rendu de l'image et sur la technologie des Worker de 4D pour l'animation.
 
 Le composant crée des instances. Les instances sont des objets composés d’un ensemble de propriétés qui vont définir les caractéristiques et le rendu visuel des barres de progression. Elles possèdent également des formules permettant d’accéder aux assesseurs et aux méthodes de génération des barres de progression.
 
@@ -11,7 +11,7 @@ Le composant permet notamment d’informer l'utilisateur sur l’état de progre
 
 # Les barres de  progressions
 
-Le composant contient deux types d’instances représentant deux formes spécifiques de barre de progression qui sont mises à disposition. La première étant de forme linéaire et la seconde de forme circulaire. Chacune possède des propriétés propres à leur design.
+Le composant contient deux types d’instances représentant deux formes spécifiques de barre de progression qui sont mises à disposition. La première étant de forme linéaire et la seconde de forme circulaire. Chacune possède des propriétés, propres à leur design.
 
 **Barre linéaire :**
 <p align="center">
