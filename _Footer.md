@@ -1,4 +1,4 @@
-AJUI Progressbar 1.1.1 - Thursday, 06 February 2020
+AJUI Progressbar 1.1.1 - Friday, 09 June 2020
 
 
 
