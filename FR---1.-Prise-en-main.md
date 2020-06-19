@@ -41,7 +41,7 @@ La seule différence en terme de code se trouvent lors de la création de l'inst
     $myCPB:=New AJUI_CircularProgressBar ()
     $myPB:=New AJUI_ProgressBar ()
 
-  //avec la classe
+  //avec les classes
     $myCPB:=AJUI_CircularProgressBar.new ()
     $myPB:=AJUI_ProgressBar.new ()
 ````
