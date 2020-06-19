@@ -29,3 +29,19 @@ Form.mypb.LaunchProgressBar ( )
 ```
 
 Nous vous conseillons également de lancer les formulaires exemples avec les méthodes préfixées « HDI » du composant pour vous faire une idée du résultat graphique et découvrir quelques cas d’utilisation ou AJUI ProgressBar apporte une réelle valeur ajoutée.
+
+# AJUI_Progressbar classes
+
+Depuis la V18R3, vous pouvez remplacer les instances retournée par **New AJUI_CircularProgressBar** et **New AJUI_ProgressBar** par l'appel des classes CircularProgressBar et ProgressBar. Les fonctions de ces deux classes utilisent les mêmes noms et les mêmes paramètres que pour les formules obtenable par l'ancienne méthode. Les valeurs par défaut sont également les mêmes.
+
+La seule différence en terme de code se trouvent lors de la création de l'instance : 
+
+````
+  //avec les formules
+    $myCPB:=New AJUI_CircularProgressBar ()
+    $myPB:=New AJUI_ProgressBar ()
+
+  //avec la classe
+    $myCPB:=AJUI_CircularProgressBar.new ()
+    $myPB:=AJUI_ProgressBar.new ()
+````
