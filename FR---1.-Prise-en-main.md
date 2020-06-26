@@ -17,7 +17,7 @@ Essayez également d’utiliser la formule permettant d’activer l’animation 
 **Extrait du code pour une barre de progression linéaire :**
 
 
-```
+```4d
 Form.mypb:=New object
 Form.mypb:=New AJUI_ProgressBar
 
@@ -36,7 +36,7 @@ Depuis la V18R3, vous pouvez remplacer les instances retournée par **New AJUI_C
 
 La seule différence en terme de code se trouvent lors de la création de l'instance : 
 
-````
+````4d
   //avec les formules
     $myCPB:=New AJUI_CircularProgressBar ()
     $myPB:=New AJUI_ProgressBar ()
